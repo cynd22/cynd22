@@ -1,7 +1,5 @@
 # hi, i'm kiseia
 
-i make small things that glow, and large things that got out of hand.
-
 i work with coding agents. i test.
 
 **[beamplay](https://github.com/cynd22/beamplay)** is a linux video player that draws films with a rolling crt beam.
